@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asian American Veteran Archive</title>
+<meta name="description" content="Oral histories of Asian American families with more than one member in the U.S. military: narrative family histories, collection records and timelines.">
+<meta property="og:title" content="Asian American Veteran Archive">
+<meta property="og:description" content="Oral histories of Asian American families with more than one member in the U.S. military: narrative family histories, collection records and timelines.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav><div class="wrap"><b><a href="index.html" style="color:inherit;text-decoration:none">Asian American Veteran Archive</a></b><span class="navlinks"><a href="index.html" aria-current="page">Home</a><a href="index.html#stories">Family stories</a><a href="about.html">About</a><a href="share.html">Share your story</a></span></div></nav>
+<div class="draft band"><div class="wrap">Draft for family review. Some details are still being checked with the families and the records.</div></div>
+<header class="hero band" id="timeline"><div class="wrap">
+  <div class="lede">
+    <h1>Asian American Veteran Archive</h1>
+    <p>Oral histories of Asian American families with more than one member in the U.S. military. They arrived while the law kept Chinese immigrants out, then put on the uniform of the country that had tried to exclude them.</p>
+  </div>
+  <div class="fig" id="tl" role="img" aria-label="Timeline from 1880 to 2026 showing the Hong and Ngai families' arrivals, military service and recognition"></div>
+  <div class="key"><span><i style="background:var(--gold)"></i>Military service</span><span><i style="background:var(--jade)"></i>Hong family</span><span><i style="background:var(--red)"></i>Ngai family</span><span><i style="background:var(--line)"></i>Second World War</span></div>
+  <ol class="dates" id="dl"></ol>
+</div></header>
+<section class="families band" id="stories"><div class="wrap">
+  <div class="sec-h"><h2>Two families, two wars</h2><p>One family grew up as the only Chinese household in a small Illinois town. The other came from a village in Taishan by way of Ellis Island. Both sent several sons, brothers and cousins into service.</p></div>
+  <div class="cards">
+    <div class="card">
+      <h2>The Hong family</h2>
+      <p class="who">Danville, Illinois, and New York City · as told by Laura Hong, niece and daughter</p>
+      <ul class="roster">
+        <li><b>Edward "Eddie" Hong</b><span>Army Signal Corps, codebreaking at Arlington Hall, then the Pacific under MacArthur. Retired Lt. Colonel.</span></li>
+        <li><b>William "Willie" Hong</b><span>Army Air Forces, European Theater, stationed in Germany.</span></li>
+        <li><b>Dr. Richard Hong</b><span>Army physician in the early 1950s, then volunteer doctor with CARE.</span></li>
+      </ul>
+      <blockquote>"It's not a sacrifice to them. … It was a privilege."</blockquote>
+      <a class="more" href="stories/hong.html">Read the Hong family story →</a>
+    </div>
+    <div class="card">
+      <h2>The Ngai family</h2>
+      <p class="who">Taishan, Guangdong, and New York City · as told by Susan Lin, daughter</p>
+      <ul class="roster">
+        <li><b>Kim Wing Ngai</b><span>Army Air Forces, 1157th Signal Company. Radio repairman in the China-Burma-India theater, flew the Hump in 1944.</span></li>
+        <li><b>Village cousins</b><span>At least three relatives enlisted with him in 1942 and trained together in New York.</span></li>
+        <li><b>The Yee relatives</b><span>Three brothers served. Their names are inscribed at a Flying Tigers memorial in Taishan.</span></li>
+      </ul>
+      <blockquote>"He was just a good person. Despite his hardship, he always showed us a happy face."</blockquote>
+      <a class="more" href="stories/ngai.html">Read the Ngai family story →</a>
+    </div>
+  </div>
+</div></section>
+<section class="band"><div class="wrap cta">
+  <div><h2>Does your family have more than one veteran?</h2><p>The archive is collecting new interviews with Asian American families whose members served in the U.S. military, in any war and any branch. Children, grandchildren, nieces and nephews are welcome to take part.</p></div>
+  <div><a class="btn" href="share.html">Share your family's story</a></div>
+</div></section>
+<footer class="band"><div class="wrap cols">
+  <div><h4>Asian American Veteran Archive</h4><p>Oral histories of Asian American families with more than one member in the U.S. military.</p><p>A student project by Ruijing (Chris) Hong, Culver Military Academy, in cooperation with the <a href="https://caww2.org">Chinese American WWII Veterans Recognition Project</a>.</p></div>
+  <div><h4>Stories</h4><ul><li><a href="stories/hong.html">The Hong family</a></li><li><a href="stories/ngai.html">The Ngai family</a></li></ul></div>
+  <div><h4>Project</h4><ul><li><a href="about.html">About and standards</a></li><li><a href="share.html">Share your family's story</a></li><li>crishonghsl@gmail.com</li></ul></div>
+</div></footer>
+<script>
+{
+const ctx=[[1882,'Chinese Exclusion Act'],[1943,'Exclusion repealed'],[2018,'Congressional Gold Medal']];
+const lanes=[
+  {name:'Hong family',c:'--jade',life:[1914,1998],svc:[[1941,1945],[1952,1954]],ev:[[1923,'Arrives at Angel Island'],[1943,'Eddie to the Pacific; Willie in Europe'],[1966,'Eddie runs for State Assembly']]},
+  {name:'Ngai family',c:'--red',life:[1922,2021],svc:[[1942,1946]],ev:[[1934,'Arrives at Ellis Island'],[1944,'Flies the Hump to China'],[2021,'Receives medal, dies']]}
+];
+const dl=[[1882,'','Chinese Exclusion Act'],[1914,'h','Edward Hong born near Canton'],[1922,'n','Kim Wing Ngai born in Taishan (about)'],[1923,'h','Eddie Hong arrives at Angel Island'],[1934,'n','Kim Wing Ngai arrives at Ellis Island'],[1941,'h','Eddie Hong admitted to the Illinois Bar, then called to service'],[1942,'n','Ngai and his cousins enlist'],[1943,'','Chinese Exclusion repealed'],[1944,'n','Ngai flies the Hump to China'],[1945,'h','Eddie Hong at Ie Shima; Willie Hong in Germany'],[1952,'h','Dr. Richard Hong serves as an Army doctor (about)'],[1966,'h','Eddie Hong runs for the State Assembly'],[2018,'','Congressional Gold Medal Act'],[2021,'n','Kim Wing Ngai receives his medal and dies']];
+document.getElementById('dl').innerHTML=dl.map(d=>`<li><b class="${d[1]}">${d[0]}</b><span>${d[2]}</span></li>`).join('');
+const s=document.getElementById('tl');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(W<10)return;
+  const L=8,R=12,y0=1880,y1=2026,x=y=>L+(y-y0)/(y1-y0)*(W-L-R);
+  const axisY=H-26,rows=[52,140,228];
+  let g=`<rect x="${x(1941)}" y="0" width="${x(1945)-x(1941)}" height="${axisY}" fill="var(--line)" opacity=".7"/>`;
+  g+=`<text x="${x(1943)}" y="${axisY-6}" text-anchor="middle" font-weight="700">WWII</text>`;
+  for(let yr=1880;yr<=2020;yr+=20){g+=`<line x1="${x(yr)}" x2="${x(yr)}" y1="${axisY}" y2="${axisY+5}" stroke="var(--ink)"/><text x="${x(yr)}" y="${axisY+20}" text-anchor="${yr===1880?'start':'middle'}">${yr}</text>`}
+  g+=`<line x1="${L}" x2="${W-R}" y1="${axisY}" y2="${axisY}" stroke="var(--ink)"/>`;
+  const label=(xx,yy,t,anchor,bold)=>`<text x="${xx}" y="${yy}" text-anchor="${anchor}" ${bold?'font-weight="700"':''}>${t}</text>`;
+  const anc=xx=>xx<90?'start':xx>W-110?'end':'middle';
+  const cy=rows[0];
+  g+=label(L,cy-26,'U.S. law and recognition','start',true);
+  g+=`<line x1="${L}" x2="${W-R}" y1="${cy}" y2="${cy}" stroke="var(--line)" stroke-width="2"/>`;
+  ctx.forEach(([yr,t],i)=>{const xx=x(yr);g+=`<rect x="${xx-5}" y="${cy-5}" width="10" height="10" transform="rotate(45 ${xx} ${cy})" fill="var(--ink)"/>`+label(xx,cy+24,t,anc(xx))});
+  lanes.forEach((ln,i)=>{
+    const yy=rows[i+1];
+    g+=label(L,yy-30,ln.name,'start',true);
+    g+=`<line x1="${x(ln.life[0])}" x2="${x(ln.life[1])}" y1="${yy}" y2="${yy}" stroke="var(${ln.c})" stroke-width="3"/>`;
+    ln.svc.forEach(([a,b])=>{g+=`<rect x="${x(a)}" y="${yy-8}" width="${Math.max(4,x(b)-x(a))}" height="16" rx="2" fill="var(--gold)"/>`});
+    ln.ev.forEach(([yr,t],j)=>{const xx=x(yr),up=j%2===1;g+=`<circle cx="${xx}" cy="${yy}" r="5" fill="var(--bg)" stroke="var(${ln.c})" stroke-width="3"/>`+label(xx,up?yy-14:yy+26,t,anc(xx))});
+  });
+  s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
